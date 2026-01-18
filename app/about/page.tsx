@@ -294,7 +294,7 @@ Your next guess (output only the 5-letter word):`}
         {/* Hackathon Context */}
         <Card className="mb-8 bg-card/50 backdrop-blur border-border">
           <CardHeader>
-            <CardTitle className="text-foreground">Built for Web Summit Hackathon</CardTitle>
+            <CardTitle className="text-foreground">Built for Grokathon 2026 London</CardTitle>
           </CardHeader>
           <CardContent className="space-y-4 text-muted-foreground">
             <p>
