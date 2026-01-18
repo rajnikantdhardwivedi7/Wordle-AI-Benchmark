@@ -298,7 +298,7 @@ Your next guess (output only the 5-letter word):`}
           </CardHeader>
           <CardContent className="space-y-4 text-muted-foreground">
             <p>
-              This project was created for the <strong className="text-foreground">Web Summit Hackathon</strong>,
+              This project was created for the <strong className="text-foreground">Grokathon xAI's Hackathon</strong>,
               inspired by Groq's impressive AI inference speed demonstrations. The goal was to build a visual,
               interactive way to compare multiple language models racing against each other in real-time.
             </p>
@@ -315,10 +315,10 @@ Your next guess (output only the 5-letter word):`}
           <CardContent className="pt-6">
             <div className="flex flex-col md:flex-row items-center justify-between gap-4">
               <div>
-                <p className="text-foreground font-medium mb-1">Built by George Jefferson</p>
+                <p className="text-foreground font-medium mb-1">Built by Rajnikant Dhar Dwivedi</p>
               </div>
               <Button asChild variant="outline" size="sm">
-                <a href="https://x.com/GeorgeJeffersn" target="_blank" rel="noopener noreferrer">
+                <a href="https://x.com/DharRajnikant" target="_blank" rel="noopener noreferrer">
                   <svg className="w-4 h-4 mr-2" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                   </svg>
